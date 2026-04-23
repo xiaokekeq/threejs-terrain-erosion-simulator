@@ -35,13 +35,13 @@ See [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) for the original license 
 
 ## Screenshots
 
+![image-20251214144312452](README.assets/image.png)
+
+![image-20251214144346864](README.assets/image_2026-04-23_12-39-43.png)
+
 ![image-20251214144215971](README.assets/image-20251214144215971.png)
 
 ![image-20251214144233981](README.assets/image-20251214144233981.png)
-
-![image-20251214144312452](README.assets/image-20251214144312452.png)
-
-![image-20251214144346864](README.assets/image-20251214144346864.png)
 
 ## Features
 
